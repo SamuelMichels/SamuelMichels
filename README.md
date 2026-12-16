@@ -6,7 +6,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/samuel-fuentes-michels-87a547279)
 ![Location: Brazil](https://img.shields.io/badge/Brazil-0F766E?style=for-the-badge)
-![Open to remote](https://img.shields.io/badge/Open_to_remote-2563EB?style=for-the-badge)
 
 </div>
 
