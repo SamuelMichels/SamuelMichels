@@ -26,41 +26,43 @@ jobs:
             profile/snake-dark.svg?palette=github-dark
 
       - name: Stats (light)
-        uses: stats-organization/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
           options: username=${{ github.repository_owner }}&custom_title=GitHub%20Stats&hide=stars,issues&show_icons=true&hide_rank=true&hide_border=true&theme=default
           path: profile/stats-light.svg
           token: ${{ github.token }}
+          fail_on_error: true
 
       - name: Stats (dark)
-        uses: stats-organization/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
           options: username=${{ github.repository_owner }}&custom_title=GitHub%20Stats&hide=stars,issues&show_icons=true&hide_rank=true&hide_border=true&theme=github_dark
           path: profile/stats-dark.svg
           token: ${{ github.token }}
+          fail_on_error: true
 
       - name: Pin gdpr-graphrag (light)
-        uses: stats-organization/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
           options: username=${{ github.repository_owner }}&repo=gdpr-graphrag&theme=default
           path: profile/pin-gdpr-graphrag-light.svg
           token: ${{ github.token }}
+          fail_on_error: true
 
       - name: Pin gdpr-graphrag (dark)
-        uses: stats-organization/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
           options: username=${{ github.repository_owner }}&repo=gdpr-graphrag&theme=github_dark&border_color=3d444d
           path: profile/pin-gdpr-graphrag-dark.svg
           token: ${{ github.token }}
+          fail_on_error: true
 
       - name: Commit cards
         run: |
-          # The stats action can write an error card and still succeed; keep the last good cards instead.
-          if grep -l "Something went wrong" profile/*.svg; then exit 1; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/*.svg
