@@ -49,10 +49,6 @@ Question answering over the GDPR that shows the path behind each answer. It cove
   <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
   <img src="./profile/stats-light.svg" height="180" alt="GitHub stats" />
 </picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=SamuelMichels&theme=github-dark-blue&hide_border=true" />
-  <img src="https://streak-stats.demolab.com?user=SamuelMichels&theme=default&hide_border=true" height="180" alt="GitHub contribution streak" />
-</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
